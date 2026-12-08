@@ -14,7 +14,7 @@ requirements:
     channel: conda-forge
 
   - name: ecoscope-workflows-ext-apn
-    version: "0.0.32"
+    version: "0.0.36"
     channel: https://repo.prefix.dev/ecoscope-workflows-custom/
 
 rjsf-overrides:
@@ -409,6 +409,7 @@ rjsf-overrides:
       - Patrol Markers
       - Event Style
       - download_attachments
+      - Patrol & Events Report  # photo caption position and details
       - Data Export
       - base_maps
       - get_template_path

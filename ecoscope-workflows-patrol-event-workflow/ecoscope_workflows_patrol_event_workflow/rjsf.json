@@ -1119,6 +1119,89 @@
       "required": [],
       "type": "object",
       "title": "Download Attachments"
+    },
+    "Patrol & Events Report": {
+      "type": "object",
+      "description": "",
+      "ecoscope:task_group": true,
+      "properties": {
+        "generate_word_doc": {
+          "additionalProperties": false,
+          "properties": {
+            "caption_position": {
+              "default": "left",
+              "oneOf": [
+                {
+                  "const": "left",
+                  "title": "Left of the photo"
+                },
+                {
+                  "const": "right",
+                  "title": "Right of the photo"
+                },
+                {
+                  "const": "top",
+                  "title": "Above the photo"
+                },
+                {
+                  "const": "bottom",
+                  "title": "Below the photo"
+                }
+              ],
+              "title": "Photo Caption Position",
+              "type": "string",
+              "description": "Where each photo's details go: left or right of it, above or below.",
+              "ecoscope:advanced": true
+            },
+            "caption_details": {
+              "default": [
+                "event_id",
+                "event_type",
+                "date",
+                "time",
+                "coordinates"
+              ],
+              "items": {
+                "oneOf": [
+                  {
+                    "const": "event_id",
+                    "title": "Event ID"
+                  },
+                  {
+                    "const": "event_type",
+                    "title": "Event type"
+                  },
+                  {
+                    "const": "date",
+                    "title": "Date"
+                  },
+                  {
+                    "const": "time",
+                    "title": "Time"
+                  },
+                  {
+                    "const": "coordinates",
+                    "title": "Coordinates"
+                  },
+                  {
+                    "const": "notes",
+                    "title": "Notes"
+                  }
+                ],
+                "type": "string"
+              },
+              "title": "Photo Caption Details",
+              "type": "array",
+              "uniqueItems": true,
+              "description": "What each photo's caption shows.",
+              "ecoscope:advanced": true
+            }
+          },
+          "required": [],
+          "type": "object",
+          "title": ""
+        }
+      }
     }
   },
   "$defs": {
@@ -1872,6 +1955,14 @@
         "skip_download"
       ]
     },
+    "Patrol & Events Report": {
+      "generate_word_doc": {
+        "ui:order": [
+          "caption_position",
+          "caption_details"
+        ]
+      }
+    },
     "ui:order": [
       "workflow_details",
       "er_client",
@@ -1883,6 +1974,7 @@
       "Patrol Markers",
       "Event Style",
       "download_attachments",
+      "Patrol & Events Report",
       "Data Export",
       "base_maps",
       "get_template_path",

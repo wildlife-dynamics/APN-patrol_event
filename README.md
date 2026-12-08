@@ -17,7 +17,7 @@ Open the workflow in Ecoscope and fill in the config page from top to bottom:
 1. **Data Source:** the park's EarthRanger site, for example `apncentral`.
 2. **Time Range:** any dates that include the patrol, with the Buenos Aires timezone.
 3. **ID de Patrulla:** the patrol's number, exactly as it appears in EarthRanger, for example `74`.
-4. **Optional extras:** map layers such as the park boundary, the map colors, and whether to include event photos (**Download Attachments**).
+4. **Optional extras:** map layers such as the park boundary, the map colors, whether to include event photos (**Download Attachments**), and how each photo is captioned (**Photo Caption Position** and **Photo Caption Details**, under the advanced settings).
 5. Press **Run**.
 
 The two settings at the very bottom, **Base Maps** and **Report Template**, are already set up, so you can leave them as they are.
@@ -59,10 +59,12 @@ The four numbers at the top give the patrol at a glance. Below them, the legs ta
 
 The report reads like the paper form APN rangers know, filled in for them.
 
-- **Patrol and team.** The patrol number, its mandates, when it started and ended, the same four numbers as the dashboard, and who took part: each leader with their team, plus anyone who joined without an EarthRanger account.
+- **Patrol and team.** The patrol's name and number, its mandates, when it started and ended, the same four numbers as the dashboard, and who took part: each leader with their team, plus anyone who joined without an EarthRanger account.
 - **Legs and closing.** The patrol leg by leg (how they travelled, when, who led, how far and how long), with everything filled in on each leg's form. The closing form follows on the same page, or a note that none was filed.
-- **Events.** A short summary by category, then a table for each category with every event's number, type, time, coordinates and details.
-- **Map and photos.** The patrol map and the event photos.
+- **Events.** A short summary by category, then a table for each category with every event's number, type, time, coordinates and details, including the notes added to the event.
+- **Map and photos.** The patrol map and the event photos. Each photo has a caption with the details you choose (event ID, type, date, time, coordinates, notes), placed to its left or right, or above or below it.
+
+The report carries the APN logo only. Each park can add its own logo in the space beside the title once the report is downloaded.
 
 Times are in Buenos Aires time, and answers are written out in full words rather than EarthRanger's internal codes.
 
